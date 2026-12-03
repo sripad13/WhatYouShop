@@ -1,0 +1,52 @@
+{
+  "name": "What You Shop",
+  "siteUrl": "https://www.whatyoushop.com",
+  "repo": "sripad13/WhatYouShop",
+  "sheetCsvUrl": "https://docs.google.com/spreadsheets/d/1rDLPr0m2iSNr4kL0xC1pLUbqnNnptrRT2EFWJPiACEQ/gviz/tq?tqx=out:csv",
+  "timezone": "Asia/Kolkata",
+  "title": "What You Shop: a new product pick every day",
+  "description": "A new product pick every day. Browse the latest finds and tap through to the store to buy.",
+  "h1": "A new product pick, every day",
+  "intro": "Browse the latest finds. Tap any product to see it at the store.",
+  "instagram": "https://instagram.com/WhatYouShop",
+  "x": "https://x.com/WhatYouShop",
+  "whatsapp": "",
+  "email": "",
+  "gaId": "G-K96FNKL8KD",
+  "adsenseClient": "ca-pub-5258499980991150",
+  "disclosure": "As an Amazon Associate I earn from qualifying purchases.",
+  "credit": "Powered by Zociowl.",
+  "faq": [
+    {
+      "q": "What is What You Shop?",
+      "a": "What You Shop shares a new product pick every day. Each pick links to the store where you can buy it."
+    },
+    {
+      "q": "Do you sell these products?",
+      "a": "No. We don't sell anything and you don't buy from us. Every product links to the seller's own page, such as Amazon."
+    },
+    {
+      "q": "How does What You Shop make money?",
+      "a": "Some links are affiliate links. If you buy through one, we may earn a small commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases."
+    },
+    {
+      "q": "Why can the price be different from what I expected?",
+      "a": "Prices and stock are set by the seller and change often. We don't show prices, so check the seller's page for the current price."
+    },
+    {
+      "q": "How often is the list updated?",
+      "a": "We add new picks every day. The newest products appear first."
+    }
+  ],
+  "about": [
+    {
+      "h": "What this site is",
+      "p": "What You Shop is a daily list of product picks. Each product has a photo and a title, and tapping it takes you to the seller's page."
+    },
+    {
+      "h": "How we choose products",
+      "p": "Edit this paragraph to describe how you pick products, for example whether you have used them yourself, how you check reviews, and what you look for. Readers and search engines trust a page more when it says this honestly."
+    }
+  ],
+  "amazonTag": ""
+}

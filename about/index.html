@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K96FNKL8KD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-K96FNKL8KD');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5258499980991150" crossorigin="anonymous"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>About | What You Shop</title>
+<meta name="description" content="About What You Shop: what this site is, how we pick products and how we earn money.">
+<link rel="canonical" href="https://www.whatyoushop.com/about/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" id="tc" content="#f3f5f9">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="What You Shop">
+<meta property="og:title" content="About | What You Shop">
+<meta property="og:description" content="About What You Shop: what this site is, how we pick products and how we earn money.">
+<meta property="og:url" content="https://www.whatyoushop.com/about/">
+<meta property="og:image" content="https://www.whatyoushop.com/images/logo.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../images/favicon-32.png?v=2" type="image/png" sizes="32x32">
+<link rel="icon" href="../images/favicon.png?v=2" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png?v=2">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<script>
+(function () {
+  var root = document.documentElement, saved = null, mq = window.matchMedia && matchMedia('(prefers-color-scheme: dark)');
+  root.className += ' js';
+  try { saved = localStorage.getItem('theme'); } catch (e) {}
+  window.setTheme = function (t) {
+    root.dataset.theme = t;
+    var m = document.getElementById('tc');
+    if (m) m.content = t === 'dark' ? '#0a0d12' : '#f3f5f9';
+  };
+  setTheme(saved || (mq && mq.matches ? 'dark' : 'light'));
+  if (!saved && mq && mq.addEventListener) mq.addEventListener('change', function (e) {
+    try { if (localStorage.getItem('theme')) return; } catch (x) {}
+    setTheme(e.matches ? 'dark' : 'light');
+  });
+})();
+</script>
+<style>
+:root { --ph: none; }
+:root {
+  --bg: #f3f5f9; --card: #ffffff; --ink: #0d1424; --muted: #566177; --line: #e1e6ee;
+  --brand: #0a5cff; --brand-2: #0841b8; --warm: #ffb400; --tile: #e8ecf3;
+  color-scheme: light dark;
+}
+:root[data-theme="dark"] {
+  --bg: #0a0d12; --card: #121821; --ink: #f1f4f9; --muted: #93a0b3; --line: #232c39;
+  --brand: #5b9bff; --brand-2: #3d7be8; --tile: #1a212b;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font-family: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5; -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+img { max-width: 100%; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--brand); color: #fff; padding: 8px 14px; border-radius: 8px; z-index: 50; }
+.skip:focus { left: 8px; }
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; }
+
+/* ---------- header ---------- */
+.top { background: var(--bg); border-bottom: 1px solid var(--line); padding-top: env(safe-area-inset-top, 0px); }
+@media (min-width: 700px) {
+  .top { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--bg) 88%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+}
+.top .in { max-width: 1120px; margin: 0 auto; padding: 10px 16px; display: grid; grid-template-columns: 1fr auto; gap: 10px 14px; align-items: center; }
+.has-search .top .in { grid-template-columns: 1fr auto; }
+.search { grid-column: 1 / -1; order: 3; position: relative; margin: 0; }
+@media (min-width: 700px) {
+  .has-search .top .in { grid-template-columns: auto minmax(260px, 520px) auto; justify-content: space-between; }
+  .search { grid-column: auto; order: 0; }
+}
+.logo { display: inline-flex; align-items: center; text-decoration: none; }
+.brand { display: block; height: 40px; width: auto; }
+.wordmark { font-weight: 800; font-size: 1.25rem; letter-spacing: -0.03em; }
+.wordmark[hidden] { display: none; }
+.brand[hidden] { display: none; }
+.search svg { position: absolute; left: 17px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; fill: none; stroke: #ffc21a; stroke-width: 2.3; stroke-linecap: round; pointer-events: none; }
+.search input {
+  width: 100%; height: 48px; border: 0; border-radius: 99px; outline: none; -webkit-appearance: none; appearance: none;
+  background: linear-gradient(180deg, #1b6bff, #0a50e0); color: #fff; font: inherit; font-size: 1rem; padding: 0 20px 0 50px;
+}
+.search input::placeholder { color: rgba(255, 255, 255, 0.78); }
+.search input:focus-visible { box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px #ffc21a; outline: none; }
+.search input::-webkit-search-cancel-button {
+  -webkit-appearance: none; width: 18px; height: 18px; cursor: pointer;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.theme {
+  width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; cursor: pointer; padding: 0;
+  border: 1px solid var(--line); background: var(--card); color: var(--ink); transition: border-color .2s ease;
+}
+.theme:hover { border-color: var(--brand); }
+.theme svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.theme .sun { display: none; }
+:root[data-theme="dark"] .theme .sun { display: block; }
+:root[data-theme="dark"] .theme .moon { display: none; }
+
+/* ---------- hero ---------- */
+.hero { padding: 26px 0 6px; }
+.hero h1 { font-size: clamp(1.75rem, 4.4vw, 2.6rem); line-height: 1.06; letter-spacing: -0.035em; font-weight: 800; margin: 0 0 8px; max-width: 22ch; }
+.intro { color: var(--muted); margin: 0; max-width: 58ch; font-size: 1.02rem; }
+.answer { color: var(--ink); margin: 0; max-width: 62ch; font-size: 1.02rem; }
+.stats { list-style: none; margin: 16px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.stats li { border: 1px solid var(--line); background: var(--card); border-radius: 99px; padding: 5px 13px; font-size: 0.86rem; color: var(--muted); }
+.stats b { color: var(--ink); font-weight: 700; }
+.crumbs { font-size: 0.86rem; color: var(--muted); margin: 0 0 10px; }
+.crumbs a { text-decoration: none; }
+.crumbs a:hover { text-decoration: underline; }
+
+/* ---------- spotlight ---------- */
+.spot { display: grid; grid-template-columns: 1fr; background: var(--card); border: 1px solid var(--line); border-radius: 22px; overflow: hidden; margin: 22px 0 6px; }
+@media (min-width: 700px) { .spot { grid-template-columns: minmax(220px, 36%) 1fr; } }
+.spot .media { border-radius: 0; display: block; aspect-ratio: 16 / 10; }
+@media (min-width: 700px) { .spot .media { aspect-ratio: auto; min-height: 280px; } }
+.spot .body { padding: 22px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 10px; }
+.spot h2 { font-size: clamp(1.3rem, 3vw, 1.85rem); line-height: 1.15; letter-spacing: -0.025em; margin: 0; }
+.spot h2 a { text-decoration: none; }
+.spot p { margin: 0; color: var(--muted); max-width: 52ch; }
+.spot .when { font-size: 0.84rem; }
+.tag { background: var(--warm); color: #1a1200; font-weight: 700; font-size: 0.74rem; padding: 4px 11px; border-radius: 99px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 8px; margin-top: 4px; padding: 12px 20px; border-radius: 99px; text-decoration: none;
+  font-weight: 600; color: #fff; background: linear-gradient(180deg, #1b6bff, #0a50e0);
+}
+.btn svg { width: 17px; height: 17px; fill: none; stroke: #ffc21a; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.btn:hover { filter: brightness(1.08); }
+
+/* ---------- chips ---------- */
+.chips { display: flex; gap: 8px; overflow-x: auto; padding: 4px 0 10px; margin: 18px 0 8px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.chips::-webkit-scrollbar { display: none; }
+.chip { flex: none; padding: 8px 15px; border: 1px solid var(--line); border-radius: 99px; background: var(--card); text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: border-color .2s ease; }
+.chip:hover { border-color: var(--brand); }
+.chip[aria-current="page"] { background: var(--brand); border-color: var(--brand); color: #fff; }
+:root[data-theme="dark"] .chip[aria-current="page"] { color: #06122b; }
+
+/* ---------- sections ---------- */
+.sec { margin: 30px 0 0; }
+.sec > h2 { font-size: 1.3rem; letter-spacing: -0.02em; margin: 0 0 14px; }
+
+/* ---------- product grid ---------- */
+.grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+@media (min-width: 640px) { .grid { grid-template-columns: repeat(3, 1fr); gap: 16px; } }
+@media (min-width: 960px) { .grid { grid-template-columns: repeat(4, 1fr); } }
+.item {
+  position: relative; display: block; padding: 8px 8px 0; text-decoration: none; background: var(--card);
+  border: 1px solid var(--line); border-radius: 20px; transition: border-color .2s ease, transform .2s ease;
+}
+.item:hover { border-color: var(--brand); transform: translateY(-2px); }
+.media { position: relative; overflow: hidden; border-radius: 13px; background: var(--tile); aspect-ratio: 1 / 1; display: block; }
+.media::before { content: ""; position: absolute; inset: 0; background: var(--ph) center / 56% no-repeat; }
+.media img { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity .35s ease, transform .5s ease; }
+.js .media img { opacity: 0; }
+.js .media img.ready { opacity: 1; }
+.item:hover .media img { transform: scale(1.04); }
+.badge { position: absolute; z-index: 2; top: 8px; left: 8px; padding: 3px 10px; border-radius: 99px; background: var(--ink); color: var(--bg); font-size: 0.72rem; font-weight: 600; }
+.meta { display: flex; flex-direction: column; gap: 3px; padding: 11px 6px 14px; }
+.cat { font-size: 0.76rem; color: var(--muted); }
+.t { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-weight: 600; font-size: 0.95rem; line-height: 1.3; letter-spacing: -0.01em; }
+.d { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 0.84rem; color: var(--muted); line-height: 1.35; }
+.go { margin-top: 4px; font-size: 0.82rem; font-weight: 600; color: var(--brand); }
+.must { position: absolute; top: -6px; left: 50%; width: 69px; height: auto; z-index: 3; transform: translateX(-50%); pointer-events: none; animation: bob 2.2s ease-in-out infinite; }
+@keyframes bob { 0%, 100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(-4px); } }
+.note { text-align: center; color: var(--muted); padding: 48px 0; grid-column: 1 / -1; margin: 0; }
+.skel { height: 260px; border-radius: 20px; background: linear-gradient(100deg, var(--tile) 30%, var(--card) 50%, var(--tile) 70%); background-size: 200% 100%; animation: shimmer 1.4s linear infinite; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+
+/* ---------- categories ---------- */
+.cats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+@media (min-width: 640px) { .cats { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 960px) { .cats { grid-template-columns: repeat(4, 1fr); } }
+.cats a { display: flex; flex-direction: column; gap: 2px; padding: 16px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); text-decoration: none; transition: border-color .2s ease; }
+.cats a:hover { border-color: var(--brand); }
+.cats b { font-size: 1rem; letter-spacing: -0.01em; }
+.cats span { font-size: 0.84rem; color: var(--muted); }
+
+/* ---------- about / FAQ ---------- */
+.faq { display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media (min-width: 800px) { .faq { grid-template-columns: 1fr 1fr; } }
+.faq div { padding: 16px 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); }
+.faq h3 { font-size: 1rem; margin: 0 0 6px; letter-spacing: -0.01em; }
+.faq p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+.join { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; padding: 20px; border: 1px solid var(--line); border-radius: 20px; background: var(--card); margin-top: 30px; }
+.join h2 { margin: 0 0 2px; font-size: 1.15rem; letter-spacing: -0.02em; }
+.join p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+
+/* ---------- text pages ---------- */
+.prose { max-width: 70ch; padding: 26px 0 10px; }
+.prose h1 { font-size: clamp(1.7rem, 4vw, 2.3rem); letter-spacing: -0.03em; line-height: 1.1; margin: 0 0 14px; }
+.prose h2 { font-size: 1.25rem; letter-spacing: -0.02em; margin: 28px 0 8px; }
+.prose p, .prose li { color: var(--ink); }
+.prose a { color: var(--brand); }
+
+/* ---------- footer ---------- */
+.foot { margin-top: 56px; border-top: 1px solid var(--line); padding: 32px 0 130px; color: var(--muted); font-size: 0.92rem; }
+.foot .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+@media (min-width: 800px) { .foot .cols { grid-template-columns: 1.4fr 1fr 1fr 1fr; } }
+.foot h2 { font-size: 0.92rem; color: var(--ink); margin: 0 0 10px; }
+.foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.foot a { text-decoration: none; }
+.foot a:hover { color: var(--brand); text-decoration: underline; }
+.foot .about-us { grid-column: 1 / -1; }
+@media (min-width: 800px) { .foot .about-us { grid-column: auto; } }
+.foot .about-us p { margin: 8px 0 0; max-width: 34ch; }
+.foot .legal { margin-top: 26px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 0.82rem; display: grid; gap: 4px; }
+
+/* ---------- follow bar ---------- */
+.follow {
+  position: fixed; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 15;
+  display: flex; align-items: center; gap: 6px; padding: 6px 6px 6px 18px; white-space: nowrap;
+  border: 1px solid var(--line); border-radius: 99px; background: var(--card);
+  background: color-mix(in srgb, var(--card) 88%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+}
+.follow span { font-size: 0.86rem; font-weight: 600; letter-spacing: -0.01em; margin-right: 6px; }
+.follow a { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; color: var(--ink); border: 1px solid var(--line); transition: border-color .2s ease, color .2s ease; }
+.follow a:hover { border-color: var(--brand); color: var(--brand); }
+.follow svg { width: 18px; height: 18px; }
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"What You Shop","url":"https://www.whatyoushop.com/","logo":"https://www.whatyoushop.com/images/logo.png","sameAs":["https://instagram.com/WhatYouShop","https://x.com/WhatYouShop"]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="in">
+<a class="logo" href="../" aria-label="What You Shop home"><img class="brand" src="../images/Header.png" alt="What You Shop" width="368" height="73"><span class="wordmark" hidden>What You Shop</span></a>
+
+<button class="theme" id="theme" type="button" aria-label="Switch light or dark theme"><svg class="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div></header>
+<main id="main" class="wrap">
+<article class="prose"><h1>About What You Shop</h1><h2>What this site is</h2><p>What You Shop is a daily list of product picks. Each product has a photo and a title, and tapping it takes you to the seller&#39;s page.</p><h2>How we choose products</h2><p>Edit this paragraph to describe how you pick products, for example whether you have used them yourself, how you check reviews, and what you look for. Readers and search engines trust a page more when it says this honestly.</p>
+<h2 id="disclosure">How we earn money</h2><p>Some links on this site are affiliate links. If you buy through one, we may earn a commission at no extra cost to you. As an Amazon Associate I earn from qualifying purchases.</p>
+<h2>Contact</h2><p>Message us on <a href="https://instagram.com/WhatYouShop">Instagram</a> or <a href="https://x.com/WhatYouShop">X</a>.</p></article>
+</main>
+<footer class="foot"><div class="wrap"><div class="cols">
+<div class="about-us"><h2>What You Shop</h2><p>A new product pick every day. Browse the latest finds and tap through to the store to buy.</p></div>
+<div><h2>Browse</h2><ul><li><a href="../">Latest picks</a></li></ul></div>
+<div><h2>About</h2><ul><li><a href="../about/">About us</a></li><li><a href="../about/#disclosure">Affiliate disclosure</a></li><li><a href="../privacy/">Privacy policy</a></li><li><a href="../sitemap.xml">Site map</a></li></ul></div>
+<div><h2>Follow</h2><ul><li><a href="https://instagram.com/WhatYouShop" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="https://x.com/WhatYouShop" target="_blank" rel="noopener noreferrer">X</a></li></ul></div>
+</div><div class="legal"><span>As an Amazon Associate I earn from qualifying purchases.</span><span>&copy; 2026 What You Shop. Powered by Zociowl.</span></div></div></footer>
+<nav class="follow" aria-label="Follow What You Shop"><span>Follow for more</span><a href="https://instagram.com/WhatYouShop" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://x.com/WhatYouShop" target="_blank" rel="noopener noreferrer" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></nav>
+<script id="wys-data" type="application/json">{"rel":"../","category":"","mustSrc":"../images/Must-Buy.png","repo":"sripad13/WhatYouShop","sheetCsvUrl":"","amazonTag":"","products":[]}</script>
+<script>
+/* Shared by the build script (Node) and the page (browser). No dependencies. */
+(function (root) {
+  'use strict';
+  var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
+  function slugify(s) {
+    return String(s || '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '')
+      .replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+  }
+  // Lowercase and ignore spaces, hyphens and underscores, so image names match loosely
+  function norm(p) {
+    var d = String(p || '');
+    try { d = decodeURIComponent(d); } catch (e) {}
+    return d.toLowerCase().replace(/[\s_-]+/g, '');
+  }
+
+  function parseCSV(text) {
+    var rows = [], row = [], cell = '', q = false, i, c;
+    for (i = 0; i < text.length; i++) {
+      c = text[i];
+      if (q) {
+        if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; }
+        else if (c === '"') q = false;
+        else cell += c;
+      } else if (c === '"') q = true;
+      else if (c === ',') { row.push(cell); cell = ''; }
+      else if (c === '\n' || c === '\r') {
+        if (c === '\r' && text[i + 1] === '\n') i++;
+        row.push(cell); rows.push(row); row = []; cell = '';
+      } else cell += c;
+    }
+    if (cell || row.length) { row.push(cell); rows.push(row); }
+    return rows;
+  }
+
+  function pad(n) { return String(n).padStart(2, '0'); }
+  function iso(d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  function toISO(s) {
+    s = String(s || '').trim();
+    if (/^\d{4}-\d{2}-\d{2}/.test(s)) return s.slice(0, 10);
+    var m = s.match(/^(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})$/);
+    if (m) {
+      var a = +m[1], b = +m[2], day = a, mon = b;
+      if (b > 12 && a <= 12) { day = b; mon = a; }   // clearly month-first
+      return m[3] + '-' + pad(mon) + '-' + pad(day);
+    }
+    var d = new Date(s);
+    return isNaN(d) ? '' : iso(d);
+  }
+  function fmtDate(s) {
+    var m = String(s || '').match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    return m ? (+m[3]) + ' ' + MONTHS[+m[2] - 1] + ' ' + m[1] : '';
+  }
+  function dayNum(s) {
+    var m = String(s || '').match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    return m ? Date.UTC(+m[1], +m[2] - 1, +m[3]) / 86400000 : NaN;
+  }
+
+  // Adds your Amazon Associates tag to amazon.* links that don't already have one
+  function tagUrl(u, tag) {
+    if (!tag || !/^https?:\/\/([^\/]+\.)?amazon\./i.test(u) || /[?&]tag=/.test(u)) return u;
+    return u + (u.indexOf('?') < 0 ? '?' : '&') + 'tag=' + encodeURIComponent(tag);
+  }
+
+  function fromCSV(text, tag) {
+    var rows = parseCSV(text);
+    var head = (rows.shift() || []).map(function (h) { return h.trim().toLowerCase().replace(/\s+/g, ''); });
+    function cell(r, n) { var i = head.indexOf(n); return i < 0 ? '' : String(r[i] || '').trim(); }
+    return rows.map(function (r) {
+      return {
+        date: toISO(cell(r, 'date')), title: cell(r, 'title'), image: cell(r, 'image'), url: tagUrl(cell(r, 'url'), tag),
+        must: /^(y|yes|true|1|x|must)/i.test(cell(r, 'mustbuy')),
+        category: cell(r, 'category'), description: cell(r, 'description')
+      };
+    }).filter(function (p) { return p.title && p.url; });
+  }
+  // Newest first; rows with the same date keep their sheet order
+  function sortProducts(list) {
+    return list.map(function (p, i) { return [p, i]; }).sort(function (a, b) {
+      if (a[0].date !== b[0].date) return a[0].date < b[0].date ? 1 : -1;
+      return a[1] - b[1];
+    }).map(function (x) { return x[0]; });
+  }
+
+  /* ---------- HTML pieces (same markup on the server and in the browser) ---------- */
+  function dataAttrs(p, pos) {
+    return ' data-title="' + esc(p.title) + '" data-url="' + esc(p.url) + '" data-pos="' + pos +
+      '" data-must="' + (p.must ? 'yes' : 'no') + '" data-date="' + esc(p.date) + '" data-cat="' + esc(p.category) + '"';
+  }
+  function imgTag(p, ctx, eager) {
+    var src = ctx.img(p.image);
+    if (!src) return '';
+    return '<img src="' + esc(src) + '" data-raw="' + esc(p.image) + '" alt="' + esc(p.title) +
+      '" width="400" height="400" loading="' + (eager ? 'eager' : 'lazy') + '" decoding="async">';
+  }
+  function cardHTML(p, i, ctx) {
+    var isNew = p.date && p.date === ctx.today;
+    return '<a class="item" href="' + esc(p.url) + '" target="_blank" rel="sponsored noopener noreferrer"' + dataAttrs(p, i + 1) + '>' +
+      '<div class="media">' + imgTag(p, ctx, i < (ctx.eager || 0)) + (isNew ? '<span class="badge">New</span>' : '') + '</div>' +
+      '<div class="meta">' +
+        (p.category ? '<span class="cat">' + esc(p.category) + '</span>' : '') +
+        '<span class="t">' + esc(p.title) + '</span>' +
+        (p.description ? '<span class="d">' + esc(p.description) + '</span>' : '') +
+        '<span class="go">View product</span>' +
+      '</div>' +
+      (p.must && ctx.mustSrc ? '<img class="must" src="' + esc(ctx.mustSrc) + '" alt="Must buy" width="108" height="37">' : '') +
+      '</a>';
+  }
+  function gridHTML(items, ctx, emptyText) {
+    if (!items.length) return '<p class="note">' + esc(emptyText || 'No picks yet. Check back soon.') + '</p>';
+    return '<div class="grid">' + items.map(function (p, i) { return cardHTML(p, i, ctx); }).join('') + '</div>';
+  }
+  function spotHTML(p, ctx) {
+    if (!p) return '';
+    var a = dataAttrs(p, 0) + ' href="' + esc(p.url) + '" target="_blank" rel="sponsored noopener noreferrer"';
+    return '<section class="spot" aria-label="Top pick">' +
+      '<a class="media"' + a + '>' + imgTag(p, ctx, true) + '</a>' +
+      '<div class="body"><span class="tag">Top pick</span>' +
+        '<h2><a' + a + '>' + esc(p.title) + '</a></h2>' +
+        (p.description ? '<p>' + esc(p.description) + '</p>' : '') +
+        (p.date ? '<p class="when">Added ' + esc(fmtDate(p.date)) + '</p>' : '') +
+        '<a class="btn"' + a + '>View product <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>' +
+      '</div></section>';
+  }
+  function statsHTML(products, ctx) {
+    var n = products.length, latest = '', week = 0, t = dayNum(ctx.today);
+    products.forEach(function (p) {
+      if (p.date && p.date > latest) latest = p.date;
+      var d = dayNum(p.date);
+      if (!isNaN(d) && !isNaN(t) && t - d >= 0 && t - d < 7) week++;
+    });
+    var h = '<li><b>' + n + '</b> ' + (n === 1 ? 'pick' : 'picks') + '</li>';
+    if (week) h += '<li><b>' + week + '</b> added this week</li>';
+    if (latest) h += '<li>Updated <b>' + esc(fmtDate(latest)) + '</b></li>';
+    return n ? h : '';
+  }
+
+  var api = {
+    esc: esc, slugify: slugify, norm: norm, parseCSV: parseCSV, iso: iso, toISO: toISO, fmtDate: fmtDate,
+    tagUrl: tagUrl, fromCSV: fromCSV, sortProducts: sortProducts, cardHTML: cardHTML, gridHTML: gridHTML,
+    spotHTML: spotHTML, statsHTML: statsHTML
+  };
+  root.WYS = api;
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+/* Page behaviour: search, live refresh from the sheet, click tracking, image name matching, theme. */
+(function () {
+  'use strict';
+  var S = window.WYS, D;
+  try { D = JSON.parse(document.getElementById('wys-data').textContent); } catch (e) { return; }
+
+  var list = document.getElementById('list'), spot = document.getElementById('spot'),
+      stats = document.getElementById('stats'), input = document.getElementById('q');
+  var today = S.iso(new Date());
+
+  /* ---------- theme ---------- */
+  var themeBtn = document.getElementById('theme');
+  if (themeBtn) themeBtn.addEventListener('click', function () {
+    var next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    window.setTheme(next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+
+  /* ---------- analytics (does nothing if blocked) ---------- */
+  var GA_DEBUG = /[?&]ga_debug/.test(location.search);
+  function track(name, params) {
+    try {
+      if (typeof gtag !== 'function') return;
+      params = params || {};
+      params.transport_type = 'beacon';
+      if (GA_DEBUG) params.debug_mode = true;
+      gtag('event', name, params);
+    } catch (e) {}
+  }
+  function onProductClick(e) {
+    var a = e.target.closest && e.target.closest('a[data-url]');
+    if (!a) return;
+    if (e.type === 'auxclick' && e.button !== 1) return;
+    track('product_click', {
+      product_name: a.getAttribute('data-title'), product_url: a.getAttribute('data-url'),
+      product_date: a.getAttribute('data-date') || '', position: +a.getAttribute('data-pos'),
+      must_buy: a.getAttribute('data-must'), category: a.getAttribute('data-cat') || '',
+      search_term: input ? input.value.trim().toLowerCase().slice(0, 60) : ''
+    });
+  }
+  ['click', 'auxclick'].forEach(function (t) {
+    if (list) list.addEventListener(t, onProductClick);
+    if (spot) spot.addEventListener(t, onProductClick);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.follow a'), function (el) {
+    el.addEventListener('click', function () { track('follow_click', { network: el.getAttribute('aria-label') }); });
+  });
+
+  /* ---------- image names: matched ignoring capitals, spaces, hyphens ---------- */
+  var MAP_KEY = 'imgmap2', MAP_TTL = 6 * 3600 * 1000, MISS_WAIT = 5 * 60 * 1000, mapPromise = null;
+  function cleanPath(path) {
+    path = (path || '').trim();
+    if (!path || /^(https?:|data:|\/\/)/i.test(path)) return path;
+    path = path.replace(/^\.?\//, '');
+    return path.indexOf('/') < 0 ? 'images/' + path : path;
+  }
+  function readCache() {
+    try { var c = JSON.parse(localStorage.getItem(MAP_KEY)); if (c && c.m && Date.now() - c.t < MAP_TTL) return c; } catch (e) {}
+    return null;
+  }
+  function getJSON(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  function freshMap() {
+    if (mapPromise) return mapPromise;
+    var repo = D.repo;
+    if (!repo) return (mapPromise = Promise.resolve({}));
+    mapPromise = getJSON('https://api.github.com/repos/' + repo + '/contents/images')
+      .then(function (l) {
+        if (!Array.isArray(l)) throw new Error('bad list');
+        return l.filter(function (f) { return f.type === 'file'; }).map(function (f) { return 'images/' + f.name; });
+      })
+      .catch(function () {
+        return getJSON('https://data.jsdelivr.com/v1/package/gh/' + repo + '@main/flat').then(function (d) {
+          return (d.files || []).map(function (f) { return f.name.replace(/^\//, ''); }).filter(function (n) { return /^images\//i.test(n); });
+        });
+      })
+      .then(function (names) {
+        var m = {};
+        names.forEach(function (n) { m[S.norm(n)] = n; });
+        if (names.length) { try { localStorage.setItem(MAP_KEY, JSON.stringify({ t: Date.now(), m: m })); } catch (e) {} }
+        return m;
+      })
+      .catch(function () { return {}; });
+    return mapPromise;
+  }
+  function resolveImg(raw) {
+    var path = cleanPath(raw);
+    if (!path || /^(https?:|data:|\/\/)/i.test(path)) return path;
+    var c = readCache();
+    return D.rel + ((c && c.m[S.norm(path)]) || path);
+  }
+  function fixImg(img) {
+    var raw = img.getAttribute('data-raw');
+    if (!raw) { img.remove(); return; }
+    var st = +img.getAttribute('data-fix') || 0;
+    img.setAttribute('data-fix', st + 1);
+    var path = cleanPath(raw), key = S.norm(path);
+    function swap(m) {
+      var f = m && m[key];
+      if (f && D.rel + f !== img.getAttribute('src')) { img.src = D.rel + f; return true; }
+      return false;
+    }
+    var c = readCache();
+    if (st === 0 && c && swap(c.m)) return;
+    if (st <= 1) {
+      if (c && Date.now() - c.t < MISS_WAIT) { img.remove(); return; }
+      freshMap().then(function (m) { if (!swap(m)) img.remove(); });
+      return;
+    }
+    img.remove();
+  }
+  document.addEventListener('error', function (e) {
+    var t = e.target;
+    if (!t || t.tagName !== 'IMG') return;
+    if (t.classList.contains('brand')) { t.hidden = true; var w = document.querySelector('.wordmark'); if (w) w.hidden = false; }
+    else if (t.classList.contains('must')) t.remove();
+    else if (t.closest('.media')) fixImg(t);
+  }, true);
+  document.addEventListener('load', function (e) {
+    if (e.target && e.target.tagName === 'IMG') e.target.classList.add('ready');
+  }, true);
+  function wire(root) {
+    Array.prototype.forEach.call(root.querySelectorAll('.media img'), function (i) {
+      if (i.complete) { if (i.naturalWidth) i.classList.add('ready'); else fixImg(i); }
+    });
+  }
+
+  /* ---------- drawing ---------- */
+  function ctx() { return { rel: D.rel, today: today, mustSrc: D.mustSrc, img: resolveImg, eager: 4 }; }
+  function filtered() {
+    var q = input ? input.value.trim().toLowerCase() : '';
+    return D.products.filter(function (p) {
+      if (D.category && S.slugify(p.category) !== D.category) return false;
+      return !q || (p.title + ' ' + p.description + ' ' + p.category).toLowerCase().indexOf(q) > -1;
+    });
+  }
+  function draw() {
+    var q = input ? input.value.trim() : '';
+    list.innerHTML = S.gridHTML(filtered(), ctx(), q ? 'No products match “' + q + '”.' : 'No picks yet. Check back soon.');
+    wire(list);
+  }
+  function drawExtras() {
+    var pool = D.category ? D.products.filter(function (p) { return S.slugify(p.category) === D.category; }) : D.products;
+    if (stats) stats.innerHTML = S.statsHTML(pool, ctx());
+    if (spot) {
+      var top = null;
+      D.products.forEach(function (p) { if (p.must && !top) top = p; });
+      spot.innerHTML = S.spotHTML(top, ctx());
+      wire(spot);
+    }
+  }
+  // Keep the "New" badge right even when the page was built on an earlier day
+  function fixNew() {
+    Array.prototype.forEach.call(document.querySelectorAll('.item[data-date]'), function (a) {
+      var m = a.querySelector('.media'), b = m && m.querySelector('.badge');
+      var isNew = a.getAttribute('data-date') === today;
+      if (isNew && !b && m) { var s = document.createElement('span'); s.className = 'badge'; s.textContent = 'New'; m.appendChild(s); }
+      if (!isNew && b) b.remove();
+    });
+  }
+
+  if (list) {
+    if (D.products.length) { wire(document); fixNew(); } else if (!list.querySelector('.skel')) { draw(); }
+
+    var timer;
+    if (input) input.addEventListener('input', function () {
+      draw();
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        var q = input.value.trim().toLowerCase();
+        if (q.length > 1) track('site_search', { search_term: q.slice(0, 60), results: list.querySelectorAll('.item').length });
+      }, 900);
+    });
+
+    // Live refresh: pick up sheet changes made since the page was built
+    if (D.sheetCsvUrl) {
+      fetch(D.sheetCsvUrl, { cache: 'no-store' })
+        .then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
+        .then(function (t) {
+          var fresh = S.sortProducts(S.fromCSV(t, D.amazonTag));
+          if (!fresh.length) return;
+          if (JSON.stringify(fresh) === JSON.stringify(D.products)) return;
+          D.products = fresh;
+          draw(); drawExtras();
+        })
+        .catch(function () {
+          if (!D.products.length) {
+            list.innerHTML = '<p class="note">Couldn’t load products right now. Please try again in a moment.</p>';
+          }
+        });
+    }
+  }
+})();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# What You Shop
+
+> A new product pick every day. Browse the latest finds and tap through to the store to buy.
+
+What You Shop shares a new product pick every day. Each product links to the seller's page. We don't sell products and we don't show prices.
+
+## Pages
+
+- [Latest picks](https://www.whatyoushop.com/): every product, newest first
+
+- [About us](https://www.whatyoushop.com/about/): how the site works and how it earns money
+- [Privacy policy](https://www.whatyoushop.com/privacy/)
