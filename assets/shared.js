@@ -97,16 +97,21 @@
     return '<img src="' + esc(src) + '" data-raw="' + esc(p.image) + '" alt="' + esc(p.title) +
       '" width="400" height="400" loading="' + (eager ? 'eager' : 'lazy') + '" decoding="async">';
   }
+  /* Product card. Design adapted from Uiverse.io (credit at the top of assets/style.css).
+     Classes use the "uv-" prefix so they cannot clash with other styles. */
   function cardHTML(p, i, ctx) {
     var isNew = p.date && p.date === ctx.today;
-    return '<a class="item" href="' + esc(p.url) + '" target="_blank" rel="sponsored noopener noreferrer"' + dataAttrs(p, i + 1) + '>' +
-      '<div class="media">' + imgTag(p, ctx, i < (ctx.eager || 0)) + (isNew ? '<span class="badge">New</span>' : '') + '</div>' +
-      '<div class="meta">' +
-        (p.category ? '<span class="cat">' + esc(p.category) + '</span>' : '') +
-        '<span class="t">' + esc(p.title) + '</span>' +
-        (p.description ? '<span class="d">' + esc(p.description) + '</span>' : '') +
-        '<span class="go">View product</span>' +
+    return '<a class="item uv-card" href="' + esc(p.url) + '" target="_blank" rel="sponsored noopener noreferrer"' + dataAttrs(p, i + 1) + '>' +
+      '<div class="uv-wrap">' +
+        '<div class="uv-image media">' + imgTag(p, ctx, i < (ctx.eager || 0)) + '</div>' +
+        '<div class="uv-content">' +
+          '<p class="uv-title">' + esc(p.title) + '</p>' +
+          (p.description ? '<p class="uv-desc">' + esc(p.description) + '</p>' : '') +
+        '</div>' +
+        '<span class="uv-btn">View product</span>' +
       '</div>' +
+      (p.category ? '<span class="uv-tag">' + esc(p.category) + '</span>' : '') +
+      (isNew ? '<span class="uv-new">New</span>' : '') +
       (p.must && ctx.mustSrc ? '<img class="must" src="' + esc(ctx.mustSrc) + '" alt="Must buy" width="108" height="37">' : '') +
       '</a>';
   }

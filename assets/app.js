@@ -150,10 +150,10 @@
   }
   // Keep the "New" badge right even when the page was built on an earlier day
   function fixNew() {
-    Array.prototype.forEach.call(document.querySelectorAll('.item[data-date]'), function (a) {
-      var m = a.querySelector('.media'), b = m && m.querySelector('.badge');
+    Array.prototype.forEach.call(document.querySelectorAll('.uv-card[data-date]'), function (a) {
+      var b = a.querySelector('.uv-new');
       var isNew = a.getAttribute('data-date') === today;
-      if (isNew && !b && m) { var s = document.createElement('span'); s.className = 'badge'; s.textContent = 'New'; m.appendChild(s); }
+      if (isNew && !b) { var s = document.createElement('span'); s.className = 'uv-new'; s.textContent = 'New'; a.appendChild(s); }
       if (!isNew && b) b.remove();
     });
   }
