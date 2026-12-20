@@ -50,6 +50,12 @@
 </script>
 <style>
 :root { --ph: none; }
+/* ---------- product cards ----------
+   From Uiverse.io by vinodjangid07 - https://uiverse.io/vinodjangid07/tender-fireant-6
+   MIT License, Copyright (c) vinodjangid07 (Vinod Jangid)
+   Adapted: classes prefixed "uv-", price line removed (prices are not shown), dark theme added. */
+:root { --uv-bg: #f5f5f5; --uv-hover: #ffffff; --uv-ink: #262626; --uv-muted: #5f6672; --uv-btn: #181818; --uv-btn-ink: #ffffff; --uv-accent: #adff2f; }
+:root[data-theme="dark"] { --uv-bg: #161c25; --uv-hover: #1e2632; --uv-ink: #e6eaf2; --uv-muted: #9aa5b6; --uv-btn: #f1f4f9; --uv-btn-ink: #0d1424; }
 :root {
   --bg: #f3f5f9; --card: #ffffff; --ink: #0d1424; --muted: #566177; --line: #e1e6ee;
   --brand: #0a5cff; --brand-2: #0841b8; --warm: #ffb400; --tile: #e8ecf3;
@@ -179,6 +185,40 @@ img { max-width: 100%; }
 .note { text-align: center; color: var(--muted); padding: 48px 0; grid-column: 1 / -1; margin: 0; }
 .skel { height: 260px; border-radius: 20px; background: linear-gradient(100deg, var(--tile) 30%, var(--card) 50%, var(--tile) 70%); background-size: 200% 100%; animation: shimmer 1.4s linear infinite; }
 @keyframes shimmer { to { background-position: -200% 0; } }
+
+/* ---------- product cards (Uiverse style) ---------- */
+.uv-card {
+  position: relative; display: block; width: 100%; min-height: 254px; padding: 15px; border: 0; border-radius: 10px;
+  background: var(--uv-bg); color: var(--uv-ink); overflow: visible; text-decoration: none; transition: all 0.3s;
+}
+.uv-card:hover { background: var(--uv-hover); border-color: transparent; transform: none; }
+.uv-wrap { height: fit-content; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 15px; }
+.uv-image.media { width: 100%; height: 170px; aspect-ratio: auto; border-radius: 0; background: transparent; transition: all 0.3s; }
+.uv-card:hover .uv-image.media { height: 120px; }
+.uv-card:hover .uv-image img { transform: none; }
+.uv-content { width: 100%; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.uv-title {
+  margin: 0; width: 100%; font-size: 0.72em; text-transform: uppercase; font-weight: 500; color: var(--uv-ink); line-height: 1.35;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; letter-spacing: 0.01em;
+}
+.uv-desc {
+  margin: 0; width: 100%; font-size: 0.72em; color: var(--uv-muted); line-height: 1.4;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.uv-btn {
+  margin-top: 10px; width: 100%; height: 40px; display: flex; align-items: center; justify-content: center;
+  background-color: var(--uv-btn); color: var(--uv-btn-ink); border-radius: 40px; font-weight: 500; font-size: 0.9rem;
+  cursor: pointer; transition: all 0.3s;
+}
+.uv-card:hover .uv-btn { margin-top: 0; }
+.uv-btn:hover { background-color: var(--uv-accent); color: #232323; }
+.uv-tag, .uv-new {
+  position: absolute; top: 12px; z-index: 2; background-color: var(--uv-accent); color: #000; padding: 6px 12px;
+  border-radius: 15px; font-size: 0.75em; font-weight: 500; line-height: 1; max-width: calc(100% - 110px);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.uv-tag { left: 12px; }
+.uv-new { right: 12px; }
 
 /* ---------- categories ---------- */
 .cats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
@@ -360,16 +400,21 @@ img { max-width: 100%; }
     return '<img src="' + esc(src) + '" data-raw="' + esc(p.image) + '" alt="' + esc(p.title) +
       '" width="400" height="400" loading="' + (eager ? 'eager' : 'lazy') + '" decoding="async">';
   }
+  /* Product card. Design adapted from Uiverse.io (credit at the top of assets/style.css).
+     Classes use the "uv-" prefix so they cannot clash with other styles. */
   function cardHTML(p, i, ctx) {
     var isNew = p.date && p.date === ctx.today;
-    return '<a class="item" href="' + esc(p.url) + '" target="_blank" rel="sponsored noopener noreferrer"' + dataAttrs(p, i + 1) + '>' +
-      '<div class="media">' + imgTag(p, ctx, i < (ctx.eager || 0)) + (isNew ? '<span class="badge">New</span>' : '') + '</div>' +
-      '<div class="meta">' +
-        (p.category ? '<span class="cat">' + esc(p.category) + '</span>' : '') +
-        '<span class="t">' + esc(p.title) + '</span>' +
-        (p.description ? '<span class="d">' + esc(p.description) + '</span>' : '') +
-        '<span class="go">View product</span>' +
+    return '<a class="item uv-card" href="' + esc(p.url) + '" target="_blank" rel="sponsored noopener noreferrer"' + dataAttrs(p, i + 1) + '>' +
+      '<div class="uv-wrap">' +
+        '<div class="uv-image media">' + imgTag(p, ctx, i < (ctx.eager || 0)) + '</div>' +
+        '<div class="uv-content">' +
+          '<p class="uv-title">' + esc(p.title) + '</p>' +
+          (p.description ? '<p class="uv-desc">' + esc(p.description) + '</p>' : '') +
+        '</div>' +
+        '<span class="uv-btn">View product</span>' +
       '</div>' +
+      (p.category ? '<span class="uv-tag">' + esc(p.category) + '</span>' : '') +
+      (isNew ? '<span class="uv-new">New</span>' : '') +
       (p.must && ctx.mustSrc ? '<img class="must" src="' + esc(ctx.mustSrc) + '" alt="Must buy" width="108" height="37">' : '') +
       '</a>';
   }
@@ -563,10 +608,10 @@ img { max-width: 100%; }
   }
   // Keep the "New" badge right even when the page was built on an earlier day
   function fixNew() {
-    Array.prototype.forEach.call(document.querySelectorAll('.item[data-date]'), function (a) {
-      var m = a.querySelector('.media'), b = m && m.querySelector('.badge');
+    Array.prototype.forEach.call(document.querySelectorAll('.uv-card[data-date]'), function (a) {
+      var b = a.querySelector('.uv-new');
       var isNew = a.getAttribute('data-date') === today;
-      if (isNew && !b && m) { var s = document.createElement('span'); s.className = 'badge'; s.textContent = 'New'; m.appendChild(s); }
+      if (isNew && !b) { var s = document.createElement('span'); s.className = 'uv-new'; s.textContent = 'New'; a.appendChild(s); }
       if (!isNew && b) b.remove();
     });
   }
